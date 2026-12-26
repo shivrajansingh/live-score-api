@@ -52,7 +52,8 @@ live-score-api/
 ├── run.sh                 # Gunicorn start script
 ├── requirements.txt       # Runtime dependencies
 ├── requirements-dev.txt   # Runtime + test/lint dependencies
-├── pyproject.toml         # pytest and Ruff configuration
+├── pytest.ini             # pytest configuration
+├── ruff.toml              # Ruff lint configuration
 ├── vercel.json            # Vercel function settings
 ├── .env.example           # Environment variable names with placeholder values
 ├── .gitignore
